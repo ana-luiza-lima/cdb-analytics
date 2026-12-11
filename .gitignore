@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Airflow
+logs/
+airflow.cfg
+airflow.db
+
+# PostgreSQL
+postgres/data/
+postgres/backups/
+
+# Twscrape - contas e sessões
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Dados coletados
+#data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testes e cache
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
